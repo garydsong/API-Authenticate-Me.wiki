@@ -5,12 +5,11 @@
 ***
 
 # API Documentation
-## Feature: 
+
+# Feature
 ### Spots
 Required 1st feature with Full CRUD
 
 ### Reviews 
-
-***
 
 # State Shape
