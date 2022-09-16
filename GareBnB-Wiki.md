@@ -6,7 +6,7 @@
 
 # API Documentation
 ## Feature: 
-###Spots - Required 1st feature with Full CRUD
-###Reviews 
+### Spots - Required 1st feature with Full CRUD
+### Reviews 
 
 ***
