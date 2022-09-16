@@ -13,7 +13,7 @@ Required 1st feature with Full CRUD
 ### Reviews 
 
 # Redux State Shape
-```
+```js
 store = {
   session: {},
   allSpots: {
