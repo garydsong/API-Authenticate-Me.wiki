@@ -4,7 +4,7 @@
 
 ***
 
-# API Documentation
+# [API Documentation](https://github.com/garydsong/API-Authenticate-Me/tree/main/backend#api-documentation)
 
 # Feature
 ### Spots
