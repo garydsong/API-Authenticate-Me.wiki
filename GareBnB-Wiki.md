@@ -12,4 +12,4 @@ Required 1st feature with Full CRUD
 
 ### Reviews 
 
-# State Shape
+# Redux State Shape
