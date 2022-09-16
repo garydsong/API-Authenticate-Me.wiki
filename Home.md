@@ -1,6 +1,6 @@
 # Welcome to the GareBnB wiki!
 
-## [API Documentation]()
+## [API Documentation](https://github.com/garydsong/API-Authenticate-Me/wiki/Database-Schema)
 API routes used to interact with the database.
 
 ## [Database Schema]()
